@@ -1,0 +1,8 @@
+Zzal.app
+node_modules
+web/dist
+.DS_Store
+# Icon candidates that lost
+icons/*
+!icons/sketch.py
+!icons/13-zzal-pencil.*

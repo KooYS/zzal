@@ -1,0 +1,18 @@
+:root{color-scheme:light dark} body{font:13px system-ui;margin:0 8px 8px;cursor:default;-webkit-user-select:none}
+main{display:flex;gap:6px;align-items:flex-start} section{flex:1;min-width:0;display:grid;gap:6px}
+p{text-align:center;margin-top:35vh;opacity:.65}
+button{all:unset;display:block;cursor:pointer} button:focus-visible{outline:3px solid Highlight;outline-offset:-3px;border-radius:8px}
+.tile{position:relative;border-radius:8px;overflow:hidden;background:#8883}
+.pick{width:100%;height:100%} .pick img{width:100%;height:100%;object-fit:cover;display:block} .pick:hover img{filter:brightness(.85)}
+.tools{position:absolute;top:5px;right:5px;display:flex;gap:4px}
+.tools button{width:22px;height:22px;display:grid;place-items:center;opacity:0}
+.tools svg{width:12px;height:12px;display:block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round} .tools .star{fill:currentColor;stroke-width:1} .tools button,.gif{background:#000b;color:#fff;border-radius:11px}
+.tile:hover .tools button,.tools button:focus,.tools .on{opacity:1} .tools .on{color:#ffd93b}
+.gif{position:absolute;left:5px;bottom:5px;padding:1px 6px;font-size:10px;font-weight:600;pointer-events:none}
+dialog{border:0;padding:0;margin:0;width:100vw;height:100vh;max-width:none;max-height:none;background:#1b1b1f;color:#fff}
+dialog[open]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px} dialog::backdrop{background:#1b1b1f}
+dialog{cursor:crosshair;touch-action:none} dialog p{margin:0;opacity:.75}
+#stage{position:relative;overflow:hidden;line-height:0} #stage img{max-width:calc(100vw - 32px);max-height:calc(100vh - 80px);pointer-events:none}
+#box{position:absolute;box-sizing:border-box;border:2px solid #fff;box-shadow:0 0 0 9999px #0009}
+#toast{position:fixed;left:50%;bottom:18px;translate:-50% 0;padding:9px 16px;border-radius:18px;background:#000d;color:#fff;
+font-weight:600;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .2s} #toast.on{opacity:1}
